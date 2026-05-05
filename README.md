@@ -19,5 +19,5 @@ All required dependencies are installed within the notebook.
 ### Option 2: Run on Colab
 1. Upload `Tool-Calling_LLM_Agent.ipynb` to Google Colab  
 2. Upload `images.zip`  
-3. Enable GPU runtime:
+3. Enable GPU runtime
 4. Run all cells
