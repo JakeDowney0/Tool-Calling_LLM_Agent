@@ -1,6 +1,6 @@
 # Tool Calling LLM Agent
 
-- This model uses a simple agentic loop to repeated call tools to agument its context until it is ready to answer a user's prompt.
+- This model uses a simple agentic loop to repeatedly call tools to agument its context until it is ready to answer a user's prompt.
 - It uses a CLIP tool to find images relevant to the prompt. It also uses a BLIP tool to caption images; the captions are added to the context.
 
 ## Dataset
